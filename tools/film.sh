@@ -1,0 +1,3 @@
+# quay đoạn giới thiệu ngắn: nhà, kéo vòng, xâu vòng mới, đổi màu, xem vòng
+. ./lib.sh; lock; fresh "am force-stop $P;"; $A shell "screenrecord --time-limit 32 --bit-rate 10000000 /sdcard/bc.mp4" & R=$!; sleep 3.5
+sw 500 500 200 700 500; sleep .8; t 360 1430; sleep 1.2; t 300 1020; sleep .8; ty "yeu%sban"; sleep 2; mine; $A shell input keyevent 4; sleep .8; t 510 1180; sleep .9; t 485 1305; sleep .9; t 360 1440; sleep 3.6; sw 520 700 150 420 400; sleep 1.5; t 540 1302; sleep 3; s 6; for i in 1 2 3 4 5; do t 620 105; sleep .3; done; wait $R; s 7; $A pull /sdcard/bc.mp4 shots/raw.mp4 >/dev/null; $A shell rm /sdcard/bc.mp4; logs 8; home; unlock

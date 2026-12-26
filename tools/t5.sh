@@ -1,0 +1,2 @@
+# bản tiếng Anh: đố vòng có số, rồi xâu lời nhắn dài
+. ./lib.sh; lock; $A shell input keyevent 3; sleep .5; fresh "am force-stop $P;" "--es lang en"; sleep 3; s 1; t 330 1230; sleep 1.5; t 540 1302; sleep 3.5; s 2; $A shell input keyevent 4; sleep .8; mine; $A shell input keyevent 4; sleep 1; t 360 1430; sleep 1.2; t 300 1020; sleep .8; ty "happy%sbirthday%smy%slove%s1998%sabc"; sleep 2.5; s 3; mine; $A shell input keyevent 4; sleep .6; t 360 1440; sleep 5; s 4; logs 5; home; unlock; python sheet.py 1 2 3 4

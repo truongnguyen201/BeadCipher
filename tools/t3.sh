@@ -1,0 +1,2 @@
+# vòng đã lưu: xem, thẻ gửi, làm thật (cần có sẵn vòng trong hộp)
+. ./lib.sh; lock; fresh "am force-stop $P;"; sleep 3.5; t 330 1230; sleep 3.5; s 1; t 190 1430; sleep 2.2; s 2; sw 360 1300 360 300 300; sleep 1; s 4; t 60 105; sleep 1.2; t 190 1302; sleep 3; s 3; $A shell "run-as $P ls cache/card" | tr -d '\r' > shots/card.txt; $A exec-out run-as $P cat cache/card/$(cat shots/card.txt) > shots/card.png; logs; home; unlock; python sheet.py 1 2 4 3
